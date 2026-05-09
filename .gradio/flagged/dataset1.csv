@@ -1,0 +1,17 @@
+text,output 0,output 1,output 2,timestamp
+Limited time offer! Get cash bonus now!!!,Ham,0.6374367193041193,"'
+        The message was classified as Ham.
+
+        Confidence: 0.64
+
+        Explanation:
+        The message appears to be normal conversation without spam indicators.
+        ",2026-05-03 17:56:55.054208
+Limited time offer! Get cash bonus now!!!,Ham,0.6374367193041193,"'
+        The message was classified as Ham.
+
+        Confidence: 0.64
+
+        Explanation:
+        The message appears to be normal conversation without spam indicators.
+        ",2026-05-03 17:56:57.444735

@@ -1,0 +1,18 @@
+text,Prediction,Confidence,Explanation,timestamp
+Win bro 😂,Spam,40.26%,"'
+The message was classified as Spam.
+
+Confidence: 40.26%
+
+Reason:
+The message contains promotional or suspicious language such as offers, urgency, or rewards.
+",2026-05-03 18:19:08.001739
+Call me later,Ham,100.0%,"This SMS is classified as Ham because it's a legitimate, common, and direct personal request. It lacks any characteristics typically associated with spam, such as suspicious links, unsolicited offers, or deceptive content.",2026-05-03 22:06:31.936893
+Congratulations! You are selected for a free vacation. Call now!,Ham,100.0%,"This SMS is classified as ham because it follows the typical pattern of informal, personal communication between acquaintances. It lacks the promotional language, suspicious links, or urgent demands for action characteristic of spam or phishing attempts.",2026-05-04 01:53:43.349027
+Congratulations! You are selected for a free vacation. Call now!,Ham,100.0%,"This SMS is classified as ham because it follows the typical pattern of informal, personal communication between acquaintances. It lacks the promotional language, suspicious links, or urgent demands for action characteristic of spam or phishing attempts.",2026-05-04 01:53:45.860555
+Congratulations! You are selected for a free vacation. Call now!,Spam,100.0%,"This SMS is classified as spam because it uses classic phishing tactics, including an unsolicited ""congratulations"" hook and a sense of false urgency. These elements are designed to manipulate the recipient into calling a high-risk number for fraudulent purposes.",2026-05-04 01:54:02.432039
+Congratulations! You are selected for a free vacation. Call now!,Spam,100.0%,"This message is classified as spam because it uses classic social engineering tactics, such as an unsolicited offer of a ""free"" prize and an urgent call to action, to lure recipients into a potential phishing or premium-rate scam.",2026-05-04 01:54:12.977502
+Win cash now by clicking this link,Spam,100.0%,"This SMS is classified as spam because it uses a high-pressure ""get-rich-quick"" hook and directs the user to an unsolicited link. These are classic markers of phishing attempts designed to steal personal information or install malware.",2026-05-04 01:54:36.204769
+Call me now,Spam,96.9%,"This SMS is classified as spam because it uses a vague, urgent ""call to action"" designed to bait recipients into engaging with an unknown sender. Such messages are characteristic of phishing attempts or toll-fraud scams intended to trick users into calling back premium-rate numbers.",2026-05-04 01:56:20.723459
+Call me now,Spam,96.9%,"This SMS is classified as spam because it uses a vague, urgent ""call to action"" designed to bait recipients into engaging with an unknown sender. Such messages are characteristic of phishing attempts or toll-fraud scams intended to trick users into calling back premium-rate numbers.",2026-05-04 01:56:22.617556
+Call me now,Spam,96.9%,"This SMS is classified as spam because it uses a vague, urgent ""call to action"" designed to bait recipients into engaging with an unknown sender. Such messages are characteristic of phishing attempts or toll-fraud scams intended to trick users into calling back premium-rate numbers.",2026-05-04 01:56:23.467886
